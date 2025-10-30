@@ -1,2 +1,2 @@
 # my-repo
-Practice account for learning Git
+Practice repo for learning Git
